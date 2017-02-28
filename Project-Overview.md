@@ -14,3 +14,6 @@ In the prosaic world, the protagonist narrates the story in the first person as 
 In the poetic world, the player navigates a poetic telling of the same story. The map of the poetic world is structured as a poem on paper, so movement is through lateral and vertical directions only. Much of the text will be figurative.
 
 The ways to travel between these two worlds, and also the ways in which they relate, are mysteries to be worked out by the player.
+
+# Release
+We intend to unveil this story in [IFComp 2017](https://ifcomp.org/about/schedule) ­— the 23rd annual Super Bowl of Interactive Fiction.
