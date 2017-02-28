@@ -1,10 +1,10 @@
-# Goals
+## Goals
 The primary goal of the _Cowherd_ project is to create a fascinating work of interactive fiction. By doing this, we hope to get slightly famous someday.
 
-# Story
+## Story
 This work is based on _The Wounded Lion_ but will deviate substantially from the original story in order to make it more awesome and to put interactivity to good use.
 
-# World Model
+## World Model
 Two worlds will be modeled:
 * the prosaic physical world of the 1860s, when the typewriter was invented
 * a poetic counterpart that serves in part to hint cryptically at solutions
@@ -15,5 +15,5 @@ In the poetic world, the player navigates a poetic telling of the same story. Th
 
 The ways to travel between these two worlds, and also the ways in which they relate, are mysteries to be worked out by the player.
 
-# Release
+## Release
 We intend to unveil this story in [IFComp 2017](https://ifcomp.org/about/schedule) ­— the 23rd annual Super Bowl of interactive fiction.
