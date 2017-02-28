@@ -16,4 +16,4 @@ In the poetic world, the player navigates a poetic telling of the same story. Th
 The ways to travel between these two worlds, and also the ways in which they relate, are mysteries to be worked out by the player.
 
 # Release
-We intend to unveil this story in [IFComp 2017](https://ifcomp.org/about/schedule) ­— the 23rd annual Super Bowl of Interactive Fiction.
+We intend to unveil this story in [IFComp 2017](https://ifcomp.org/about/schedule) ­— the 23rd annual Super Bowl of interactive fiction.
