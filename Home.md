@@ -1,5 +1,5 @@
 ## Goals
-The primary goal of the _Cowherd_ project is to create a fascinating work of interactive fiction. By doing this, we hope to get slightly famous someday.
+The primary goal of the _Cowherd_ project is to create a gnarly work of interactive fiction. By doing this, we hope to get slightly famous someday.
 
 ## Story
 This work is based on _The Wounded Lion_ but will deviate substantially from the original story in order to make it more awesome and to put interactivity to good use.
